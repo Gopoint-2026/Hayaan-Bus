@@ -12,4 +12,4 @@ Somaliland Express - Bus Transport & Logistics Booking App
 - Fully responsive (Android, iOS, Desktop)
 
 ## Live App
-https://citycafee.github.io/Hayaan-Bus/
+https://gopoint-2026.github.io/Hayaan-Bus/
